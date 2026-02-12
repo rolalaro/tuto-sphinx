@@ -11,7 +11,7 @@ Check out the :doc:`usage` section for further information, including how to
 
 .. note::
 
-   This project is under active development.
+   This project is a learning material to understand how to use Sphinx.
 
 .. toctree::
    :maxdepth: 2
